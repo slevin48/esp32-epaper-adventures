@@ -20,6 +20,7 @@ Full pin map and setup notes: [docs/board.md](docs/board.md)
 | [`journal/`](journal/) | Dated entries: what I tried, what worked, what broke |
 | [`projects/`](projects/) | Code for each experiment, one folder per project |
 | [`docs/`](docs/) | Reference notes: pins, tooling, flashing |
+| [`BACKLOG.md`](BACKLOG.md) | Ideas for the next adventures |
 
 ## Journal
 
